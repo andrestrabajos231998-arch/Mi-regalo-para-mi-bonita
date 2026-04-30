@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Paola Ayala</title>
+    <style>
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+        }
+        .card {
+            background: white;
+            padding: 50px 30px;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+            text-align: center;
+            max-width: 450px;
+            border: 1px solid #eee;
+            position: relative;
+        }
+        .heart {
+            color: #e74c3c;
+            font-size: 2.5rem;
+            animation: heartbeat 1.5s infinite;
+            margin-bottom: 15px;
+        }
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+        h1 { 
+            color: #2c3e50; 
+            font-weight: 300;
+            margin-top: 0;
+        }
+        .name {
+            color: #c0392b;
+            font-weight: 600;
+            display: block;
+            font-size: 1.8rem;
+            margin-top: 5px;
+        }
+        .message { 
+            color: #555; 
+            line-height: 1.8; 
+            font-size: 1.1rem;
+            font-style: italic;
+        }
+        .divider {
+            height: 1px;
+            width: 50px;
+            background: #ddd;
+            margin: 20px auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="heart">❤</div>
+        <h1>¡Feliz Día del Psicólogo! <span class="name">Paola Ayala</span></h1>
+        <div class="divider"></div>
+        <p class="message">
+            "Para la mujer que sabe leer el alma con solo una mirada. Admiro tu entrega, tu empatía y la luz que llevas a la vida de los demás, pero sobre todo, agradezco la magia que traes a la mía. Te amo."
+        </p>
+    </div>
+</body>
+</html>
